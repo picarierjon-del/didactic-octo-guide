@@ -1,0 +1,43 @@
+body { font-family: Arial, sans-serif; margin:0; background:#f4f4f4; }
+header { background:#1f6feb; color:#fff; padding:0.8em 1em; display:flex; align-items:center; }
+header h1 { flex:1; margin:0; font-size:1.2em; }
+.menu-btn { background:none; border:none; color:#fff; font-size:1.5em; margin-right:0.5em; cursor:pointer; }
+
+.tabs { display:flex; background:#eee; overflow-x:auto; }
+.tab-button { flex:1; padding:0.6em; border:none; background:none; cursor:pointer; }
+.tab-button.active { background:#ddd; font-weight:bold; }
+
+.tab { display:none; padding:1em; }
+.tab.active { display:block; }
+
+.card { background:#fff; padding:1em; margin-bottom:1em; border-radius:6px; }
+.row { display:flex; gap:1em; margin-bottom:1em; flex-wrap:wrap; }
+label { flex:1; font-size:0.9em; }
+input, select { width:100%; padding:0.4em; margin-top:0.3em; }
+
+.primary { background:#1f6feb; color:#fff; border:none; padding:0.5em 1em; border-radius:4px; cursor:pointer; }
+.secondary, .danger { border:none; padding:0.5em 1em; border-radius:4px; cursor:pointer; }
+.secondary { background:#ccc; }
+.danger { background:#e74c3c; color:#fff; }
+
+.table-wrapper { overflow-x:auto; }
+table { width:100%; border-collapse:collapse; }
+th, td { border-bottom:1px solid #ddd; padding:0.4em; text-align:left; }
+
+.cards { display:flex; flex-wrap:wrap; gap:0.5em; }
+.mini-card { background:#fff; padding:0.8em; flex:1 1 120px; border-radius:6px; text-align:center; }
+.mini-card.wide { flex:1 1 100%; }
+
+.chart-card { background:#fff; padding:1em; margin-top:1em; border-radius:6px; }
+
+#drawer { position:fixed; top:0; left:-260px; width:240px; height:100%; background:#fff; box-shadow:2px 0 5px rgba(0,0,0,.3); transition:0.3s; padding:1em; z-index:1000; }
+#drawer.open { left:0; }
+#scrim { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.3); z-index:900; }
+#scrim.show { display:block; }
+
+.dark-toggle { display:block; margin-top:1em; }
+
+body.dark { background:#222; color:#eee; }
+body.dark header { background:#333; }
+body.dark .card, body.dark .mini-card, body.dark .chart-card, body.dark table { background:#333; color:#eee; }
+body.dark .tab-button.active { background:#555; }
